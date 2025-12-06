@@ -1,0 +1,79 @@
+/* Estilo geral da página */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #BA55D3, #FF69B4);
+}
+
+/* Container central */
+.container {
+    margin-top: 50px;
+    padding: 20px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Títulos */
+h1 {
+    color: #ffffff;
+    font-size: 42px;
+    text-shadow: 2px 2px 4px #00000055;
+}
+
+/* Parágrafo comum */
+p {
+    color: #fff;
+    font-size: 22px;
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: 1.6;
+    text-shadow: 1px 1px 3px #00000055;
+}
+
+/* Segundo parágrafo com mais destaque */
+.paragrafo2 {
+    margin-top: 50px;
+    margin-bottom: 50px;
+    font-size: 24px;
+}
+
+/* Fotos nas laterais */
+.laterais {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 40px auto;
+    max-width: 900px;
+}
+
+/* Estilo das imagens laterais */
+.laterais img {
+    width: 260px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #00000055;
+}
+
+/* Botão */
+.botao {
+    margin-top: 40px;
+}
+
+button {
+    background-color: #DC143C;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #4B0082;
+    transform: scale(1.1);
+}

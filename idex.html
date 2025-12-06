@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedido Especial ❤️</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Biblioteca para gerar QR Code -->
+    <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Tenho algo especial pra te dizer... ❤️</h1>
+
+    <!-- Primeiro parágrafo -->
+    <p>
+        Desde o momento em que nos encontramos, tudo se tornou melhor, e eu espero muito poder viver o resto da minha vida ao seu lado, construir nossa família e ter nossa pequena Aurora. Como já disse antes, a vida ao seu lado é melhor, e a nossa história deve ser lembrada como o dia em que você me escolheu kkkkk.....
+    </p>
+
+    <!-- Fotos nas laterais -->
+    <div class="laterais">
+        <img src="img/img1.jpg" alt="VOCÊ">
+        <img src="img/img2.jpg" alt="ME COMPLETA">
+    </div>
+
+    <!-- Segundo parágrafo com mais espaçamento -->
+    <p class="paragrafo2">
+        E, só pra finalizar, eu queria te dizer o quanto você é linda aos meus olhos, porque — assim como você me chama de andarilho — uma das coisas mais lindas para mim são as estrelas, e eu poderia juntar todas as estrelas possíveis que ainda assim não chegariam nem à metade do brilho dos seus olhos. Eu passaria horas e horas olhando para eles, porque são a minha paisagem mais bonita.
+    </p>
+
+    <h1>💍 Você quer namorar comigo? 💖</h1>
+
+    <div class="botao">
+        <button onclick="aceitar()">Sim! ❤️</button>
+    </div>
+
+    <!-- QR Code -->
+    <div style="margin-top: 40px;">
+        <h2>Escaneie e veja meu site 💖</h2>
+        <div id="qrcode"></div>
+    </div>
+
+</div>
+
+<script>
+    function aceitar() {
+        alert("! ❤️ EU TE AMO MINHA PRINCESA!");
+    }
+
+    // Gerar QR Code
+    const siteUrl = "http://127.0.0.1:5500/idex.html"; // <-- Coloque aqui o link do seu site
+    QRCode.toCanvas(document.getElementById('qrcode'), siteUrl, { width: 200 }, function (error) {
+        if (error) console.error(error);
+        console.log('QR Code gerado!');
+    });
+</script>
+
+</body>
+</html>
+
